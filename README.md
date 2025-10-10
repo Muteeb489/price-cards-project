@@ -13,8 +13,3 @@ This project helped me understand how to align, position, and scale UI elements 
 - 🎨 **Reusable Components** — easy to modify or extend with more pricing tiers.
 
 ---
-
-## 📸 Preview
-
-*(Add a screenshot here once deployed)*  
-Example:
